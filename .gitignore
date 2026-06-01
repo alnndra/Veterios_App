@@ -1,0 +1,39 @@
+# Archivos de Android Studio
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Archivos de build
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# Archivos de gradle
+gradle-wrapper.jar
+/gradle/
+gradlew
+gradlew.bat
+
+# Archivos de usuario
+*.hprof
+*.log
+
+# Archivos de claves
+*.jks
+*.keystore
+google-services.json
+
+# Archivos del sistema
+Thumbs.db
+*.DS_Store

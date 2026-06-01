@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#3A9E9A</color>
+    <color name="teal_dark">#2E7D7A</color>
+    <color name="orange">#E8832A</color>
+    <color name="orange_light">#FDE8D0</color>
+    <color name="navy">#1E2D40</color>
+    <color name="cream">#FBF8F4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_text">#9E958C</color>
+    <color name="gray_border">#EAE5DF</color>
+    <color name="gray_input">#F3EFE9</color>
+    <color name="green_pill_bg">#D6F0BC</color>
+    <color name="green_pill_text">#2A5A0A</color>
+    <color name="teal_pill_bg">#D0F0EC</color>
+    <color name="teal_pill_text">#0A5E54</color>
+    <color name="red_bg">#FCE0E0</color>
+    <color name="red_text">#8A1F1F</color>
+    <color name="amber_bg">#FAEEDA</color>
+    <color name="amber_text">#633806</color>
+</resources>
